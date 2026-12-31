@@ -91,8 +91,8 @@ const CONTENT = {
 </script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFFFFF;--card:#fff;--text:#17131A;--muted:#5A515C;--pri:#B93049;--on:#fff;--soft:#FBE3E7;--line:#EBDDDF;--ink:#17131A;--band:#CF3F55}
-[data-theme=dark]{--bg:#100D12;--card:#1C1720;--text:#F7F1F3;--muted:#C4B8C0;--pri:#FF7A90;--on:#1F0A0F;--soft:#43202A;--line:#3A2E37;--ink:#211A26;--band:#8F1C31}
+:root{--bg:#FFFFFF;--card:#fff;--text:#17131A;--muted:#5A515C;--pri:#0E5E75;--on:#fff;--soft:#DCEFF4;--line:#D5E5EA;--ink:#17131A;--band:#0E5E75}
+[data-theme=dark]{--bg:#100D12;--card:#1C1720;--text:#F7F1F3;--muted:#C4B8C0;--pri:#5BC0DA;--on:#08222B;--soft:#163B47;--line:#24424D;--ink:#211A26;--band:#0A4355}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Arabic',system-ui,Tahoma,sans-serif;line-height:1.8;overflow-wrap:anywhere}
@@ -148,16 +148,16 @@ h2::after{content:"";display:block;width:72px;height:8px;background:var(--pri);m
 #home{background:var(--ink);color:#fff;text-align:start;border-bottom:10px solid var(--band)}
 #home h1{font-size:clamp(48px,12vw,92px);line-height:1.25;font-weight:700}
 #home h1 small{color:#D9CFD6}
-#home .role{color:#FF8FA2;font-size:clamp(20px,4vw,28px);font-weight:700}
+#home .role{color:#5BC0DA;font-size:clamp(20px,4vw,28px);font-weight:700}
 #home .muted{color:#D9CFD6;font-size:18px}
 #home .actions{justify-content:flex-start}
 #home .btn{color:#fff;border:2px solid #fff;font-weight:700;font-size:16px;padding:10px 24px}
-#home .btn.main{background:#CF3F55;border-color:#CF3F55}
+#home .btn.main{background:#0E5E75;border-color:#0E5E75}
 .heroRow{display:flex;gap:32px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .heroRow>div{flex:1 1 320px;min-width:0}
 .logo-l{width:min(340px,100%);margin:0}
 .bars{display:flex;gap:10px;align-items:flex-end;height:64px;margin-top:40px}
-.bars span{flex:1;background:#CF3F55;transform-origin:bottom;animation:grow .9s ease-out both}
+.bars span{flex:1;background:#0E5E75;transform-origin:bottom;animation:grow .9s ease-out both}
 @keyframes grow{from{transform:scaleY(0)}}
 #process,#contact{background:var(--band);color:#fff}
 #process h2,#contact h2{color:#fff}
@@ -166,7 +166,7 @@ h2::after{content:"";display:block;width:72px;height:8px;background:var(--pri);m
 #process .card{color:var(--text)}
 #contact a{color:#fff}
 #contact .btn{border:2px solid #fff;font-weight:700}
-#contact .btn.main{background:#fff;color:#8F1C31}
+#contact .btn.main{background:#fff;color:#0A4355}
 .card{border-width:2px;border-top:6px solid var(--pri);transition:transform .2s}
 .card:hover{transform:translateY(-4px)}
 .num{width:48px;height:48px;font-size:22px;font-weight:700}
@@ -198,7 +198,7 @@ h2::after{content:"";display:block;width:72px;height:8px;background:var(--pri);m
 .bars span{animation:grow .9s cubic-bezier(.2,.9,.3,1.5) both,pulse 2.5s 1.2s ease-in-out infinite}
 .bars span:nth-child(even){animation-delay:.2s,1.8s}
 .btn.main{animation:glow 2s infinite}
-@keyframes glow{0%{box-shadow:0 0 0 0 rgba(207,63,85,.7)}100%{box-shadow:0 0 0 16px rgba(207,63,85,0)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(14,94,117,.7)}100%{box-shadow:0 0 0 16px rgba(14,94,117,0)}}
 .reveal{transform:translateY(70px) scale(.94);transition:.8s cubic-bezier(.2,.9,.3,1.25)}
 .reveal .card{opacity:0}
 .reveal.show .card{animation:rise .7s cubic-bezier(.2,.9,.3,1.4) forwards}
@@ -212,7 +212,7 @@ h2::after{content:"";display:block;width:72px;height:8px;background:var(--pri);m
 .card:hover{transform:none}
 h2::after{transition:width .9s .4s}
 .reveal:not(.show) h2::after{width:0}
-#progress{position:fixed;top:0;left:0;right:0;height:5px;background:#CF3F55;transform:scaleX(0);transform-origin:left;z-index:9}
+#progress{position:fixed;top:0;left:0;right:0;height:5px;background:#0E5E75;transform:scaleX(0);transform-origin:left;z-index:9}
 [dir=rtl] #progress{transform-origin:right}
 @media(prefers-reduced-motion:reduce){
  .dash,.dash *,.heroRow *,.bars span,.btn.main,.reveal .card{animation:none!important}
@@ -221,7 +221,7 @@ h2::after{transition:width .9s .4s}
 .story{text-align:center}
 .story svg{width:100%;max-width:480px;overflow:visible}
 .story circle{fill:#fff;transform:translate(var(--sx),var(--sy));transition:transform 1.3s cubic-bezier(.6,-.2,.2,1.2),fill .8s}
-.story.sorted circle{fill:#CF3F55;transform:translate(var(--tx),var(--ty))}
+.story.sorted circle{fill:#0E5E75;transform:translate(var(--tx),var(--ty))}
 .story path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .3s,opacity .2s}
 .story.sorted path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset 1.2s 1.4s,opacity 0s 1.4s}
 #home .story .btn{margin-top:12px;border-width:1px;font-weight:500;font-size:14px;padding:6px 18px}
@@ -229,7 +229,7 @@ h2::after{transition:width .9s .4s}
 .steps{grid-template-columns:repeat(5,1fr);gap:16px}
 .steps li{position:relative;text-align:center}
 .steps li:not(:last-child)::after{content:"";position:absolute;top:23px;inset-inline-start:calc(50% + 32px);width:calc(100% - 48px);height:3px;background:#fff}
-#process .num{background:#fff;color:#8F1C31}
+#process .num{background:#fff;color:#0A4355}
 #process .muted{color:#fff}
 @media(max-width:700px){.row{grid-template-columns:1fr;gap:8px}.steps{grid-template-columns:1fr}
  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;text-align:start}.steps .num{grid-row:span 2}.steps li:not(:last-child)::after{display:none}}
@@ -257,14 +257,14 @@ html{scroll-snap-type:none}
 .cap h2{color:#fff;margin:0;font-size:clamp(32px,6vw,56px)}
 .cap h2::after{margin-inline:auto;width:72px!important}
 .cap p{color:#D9CFD6;margin-top:6px}
-#home .cap .role{color:#FF8FA2}
+#home .cap .role{color:#5BC0DA}
 #home .cap .actions{justify-content:center;margin-top:12px}
 #home .cap .btn{padding:6px 16px;font-size:15px}
 #cv{flex:1 1 0;min-height:0;width:100%;direction:ltr}
 .pipe{display:flex;justify-content:center;padding:8px 12px 14px}
 .pipe button{flex:1;max-width:160px;border:0;border-radius:0;padding:0;background:none;color:#D9CFD6;font-size:12px}
 .pipe i{display:block;height:6px;background:#43384A;margin:0 2px 6px;border-radius:3px}
-.pipe .done i{background:#CF3F55}
+.pipe .done i{background:#0E5E75}
 .pipe [aria-current=step]{color:#fff;font-weight:700}
 @media(max-height:600px){.cap img{display:none}}
 #app>#home.film{height:auto}
@@ -295,14 +295,14 @@ html{scroll-snap-type:none}
 #home .cap h1 small,.cap p{color:var(--muted)}
 #home .cap .role{color:var(--pri)}
 #home .stage .btn{color:var(--text);border-color:var(--pri)}
-#home .stage .btn.main{color:#fff;background:#CF3F55;border-color:#CF3F55}
+#home .stage .btn.main{color:#fff;background:#0E5E75;border-color:#0E5E75}
 .pipe button,.pipe [aria-current=step]{color:var(--text)}
 .pipe i{background:var(--line)}
 #contact h2{color:var(--pri)}
 #contact h2::after{background:var(--pri)}
 #contact a{color:var(--pri)}
 #contact .btn{border-color:var(--pri)}
-#contact .btn.main{background:#CF3F55;border-color:#CF3F55;color:#fff}
+#contact .btn.main{background:#0E5E75;border-color:#0E5E75;color:#fff}
 /* مربعات المهارات */
 .gh{margin:22px 0 10px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
@@ -341,20 +341,20 @@ details[open] p{animation:rise .4s ease both;margin-top:6px}
 #mail{display:flex;flex-direction:column;gap:6px;color:var(--text)}
 #mail label{font-weight:700;font-size:14px}
 #mail input,#mail textarea{font:inherit;width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);margin-bottom:6px}
-#contact #mail .btn{align-self:stretch;background:#CF3F55;color:#fff;border-color:#CF3F55}
+#contact #mail .btn{align-self:stretch;background:#0E5E75;color:#fff;border-color:#0E5E75}
 .note{font-size:12px}
 #mail:hover{transform:none;translate:none;scale:1;box-shadow:none}
 /* شكل الأزرار الجديد */
 button,.btn,#home .stage .btn,#contact .btn{border-radius:999px;border:0;padding:8px 22px;font-weight:700;background:color-mix(in srgb,var(--pri) 11%,transparent);color:var(--pri);transition:transform .2s,box-shadow .2s,background .2s}
-button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(185,48,73,.28)}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,94,117,.28)}
 button:active,.btn:active{transform:scale(.96)}
-.btn.main,button[aria-pressed=true],#home .stage .btn.main,#contact #mail .btn{background:linear-gradient(135deg,#D9475E,#9E1F38);color:#fff}
+.btn.main,button[aria-pressed=true],#home .stage .btn.main,#contact #mail .btn{background:linear-gradient(135deg,#16758F,#0A4355);color:#fff}
 [data-theme=dark] button,[data-theme=dark] .btn{background:color-mix(in srgb,var(--pri) 20%,transparent)}
-[data-theme=dark] .btn.main,[data-theme=dark] button[aria-pressed=true],[data-theme=dark] #contact #mail .btn{background:linear-gradient(135deg,#D9475E,#9E1F38);color:#fff}
+[data-theme=dark] .btn.main,[data-theme=dark] button[aria-pressed=true],[data-theme=dark] #contact #mail .btn{background:linear-gradient(135deg,#16758F,#0A4355);color:#fff}
 .ctr button{padding:6px 16px}
 .pipe button,.pipe button:hover{border-radius:0;padding:0;background:none;box-shadow:none;transform:none;color:var(--text)}
-#top{padding:0;background:linear-gradient(135deg,#D9475E,#9E1F38);color:#fff}
-[data-theme=dark] #top{background:linear-gradient(135deg,#D9475E,#9E1F38)}
+#top{padding:0;background:linear-gradient(135deg,#16758F,#0A4355);color:#fff}
+[data-theme=dark] #top{background:linear-gradient(135deg,#16758F,#0A4355)}
 [data-theme=dark] .pipe button{background:none}
 /* الأدوات: صفوف متساوية ومرتبة */
 .tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;direction:ltr}
@@ -368,9 +368,9 @@ button:active,.btn:active{transform:scale(.96)}
 /* أزرار التواصل */
 .clinks{display:flex;flex-direction:column;gap:10px;margin-top:16px;max-width:340px}
 #contact .clink{display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--text);font-weight:700;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
-#contact .clink svg{flex:none;width:36px;height:36px;padding:7px;border-radius:10px;background:linear-gradient(135deg,#D9475E,#9E1F38);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#contact .clink svg{flex:none;width:36px;height:36px;padding:7px;border-radius:10px;background:linear-gradient(135deg,#16758F,#0A4355);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #contact .clink span{min-width:0;overflow-wrap:anywhere}
-#contact .clink:hover{transform:translateY(-3px);border-color:var(--pri);box-shadow:0 8px 18px rgba(185,48,73,.2)}
+#contact .clink:hover{transform:translateY(-3px);border-color:var(--pri);box-shadow:0 8px 18px rgba(14,94,117,.2)}
 #langBtn{min-width:56px}
 
 /* Skills redesign: preserve the original site palette */
@@ -470,7 +470,7 @@ button:active,.btn:active{transform:scale(.96)}
 }
 
 /* Education section refinement — preserves the portfolio's original palette */
-#education .education-wrap{display:flex;align-items:flex-start;gap:22px;max-width:850px;padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--card);border-inline-start:5px solid var(--pri);box-shadow:0 12px 32px rgba(40,15,25,.06)}
+#education .education-wrap{display:flex;align-items:flex-start;gap:22px;max-width:850px;padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--card);border-inline-start:5px solid var(--pri);box-shadow:0 12px 32px rgba(10,45,55,.06)}
 #education .education-mark{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:14px;background:var(--soft);color:var(--pri)}
 #education .education-mark svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 #education .education-content{min-width:0;flex:1}
@@ -484,6 +484,9 @@ button:active,.btn:active{transform:scale(.96)}
 #education .education-foot svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:560px){#education .education-wrap{padding:19px;gap:14px}#education .education-mark{width:46px;height:46px;flex-basis:46px}#education .education-mark svg{width:24px;height:24px}#education .education-place{font-size:14px}}
 
+/* أزرق بترولي: مربعات الأدوات بلون واحد */
+[data-theme=light] .tile{--c:#0E5E75!important}
+[data-theme=dark] .tile{--c:#5BC0DA!important}
 </style>
 </head>
 <body>
@@ -573,7 +576,7 @@ function draw(time){
     const x=X(v(0))+Math.sin(time/900+i)*7*drift, y=Y(v(1))+Math.cos(time/1100+i*2)*7*drift;
     const dirty=i%6===5&&cur<2;
     g.globalAlpha=v(3); g.beginPath(); g.arc(x,y,R*v(2),0,7);
-    if(dirty){g.strokeStyle=ink;g.lineWidth=2;g.stroke()} else {g.fillStyle="#CF3F55";g.fill()}
+    if(dirty){g.strokeStyle=ink;g.lineWidth=2;g.stroke()} else {g.fillStyle=theme==="dark"?"#5BC0DA":"#0E5E75";g.fill()}
   }
   /* عدسة الفهم */
   a=near(1); if(a){const lx=X(.5+Math.sin(time/1400)*.25),ly=Y(.45+Math.cos(time/1900)*.18),lr=Math.min(h*.2,80);
@@ -620,7 +623,7 @@ const TOOL_LOGOS={
  "KoboToolbox":{color:"#2D7FB8",svg:`<path d="M4 3h16v18H4z" fill="#2D7FB8" stroke="none"/><path d="M8 12l3 3 5-6" stroke="#fff" stroke-width="2.2" fill="none"/>`},
  "Google Forms":{color:"#7248B9",svg:`<path d="M6 2h9l4 4v16H6z" fill="#7248B9" stroke="none"/><path d="M15 2v5h4M9 11h7M9 15h7M9 19h4" stroke="#fff" stroke-width="1.5" fill="none"/>`}
 };
-const tile=i=>{const key=typeof i==="string"?i:i.en; const [ic,c]=LOOK[key]||["check","#B93049"]; const logo=TOOL_LOGOS[key];
+const tile=i=>{const key=typeof i==="string"?i:i.en; const [ic,c]=LOOK[key]||["check","#0E5E75"]; const logo=TOOL_LOGOS[key];
   return `<div class="tile${key==='SQL'?' sql-logo':''}" role="button" tabindex="0" style="--c:${logo?logo.color:c}"><svg viewBox="0 0 24 24" aria-hidden="true">${logo?logo.svg:`<path d="${ICON[ic]}"/>`}</svg><bdi>${t(i)}</bdi></div>`};
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 function projects(){
